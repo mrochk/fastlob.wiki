@@ -1,3 +1,0 @@
-`fastlob` is a fast & minimalist fixed decimal precision limit-order-book (LOB) package in pure Python with almost no dependencies.
-
-In fact, the name `fastlob` was chosen because `pylob` was already taken on PyPI. But, in fact, this package is more focused on usability and correctness. The idea for this project came after trying to use any of the currently available LOB packages in Python. There are good LOB implementations in C++, Java or Go, but none in *pure* Python (ports from C++ or Rust to Python exist however). This package is almost self-contained, as it only relies on very lightweight third-party packages.
