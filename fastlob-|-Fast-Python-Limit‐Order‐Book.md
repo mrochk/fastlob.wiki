@@ -1,1 +1,0 @@
-`fastlob` is a fast & minimalist fixed decimal precision limit-order-book (LOB) implementation in pure Python with almost no dependencies.
